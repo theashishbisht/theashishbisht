@@ -21,20 +21,22 @@
 
 <br>
 
----
+<!-- ============================== STATUS STRIP ============================== -->
+<div align="center">
+  <img src="https://img.shields.io/badge/📍_Vadodara,_India-1a1b27?style=flat-square" />
+  <img src="https://img.shields.io/badge/💼_Senior_Data_Analyst_@_Naabhik_Solutions-1a1b27?style=flat-square" />
+  <img src="https://img.shields.io/badge/🟢_Open_to_Collaborate-1a1b27?style=flat-square" />
+</div>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"> About Me
 
-```yaml
-name:        Ashish Bisht
-role:        Senior Data Analyst @ Naabhik Solutions
-location:    Vadodara, Gujarat, India 🇮🇳
-focus:       SAP FICO • Data Quality & Governance • Analytics
-stack:       SAP Datasphere • HANA • Databricks • Azure • Python • SQL
-currently:   Sharpening Kafka and real-time data flows
-ask_me_about: [SAP, SQL, Python, Spark, Databricks, Data Governance]
-fun_fact:    "I make data-driven jokes — they're statistically significant 📊"
-```
+> *Bridging enterprise **SAP ecosystems** with modern **cloud data platforms** — turning complex financial and operational data into governed, analytics-ready pipelines.*
+
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding animation" />
 
 - 💼 **Senior Data Analyst** at **Naabhik Solutions**, working across the SAP data ecosystem
 - 🧩 Specializing in **SAP FICO**, **Data Quality**, and **Data Governance**
@@ -44,7 +46,38 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
 - 📫 Reach me at **[abisht129@gmail.com](mailto:abisht129@gmail.com)**
 - 🌐 Portfolio → **[theashishbisht.github.io](https://theashishbisht.github.io/)**
 
----
+<br clear="right" />
+
+```yaml
+name:         Ashish Bisht
+role:         Senior Data Analyst @ Naabhik Solutions
+location:     Vadodara, Gujarat, India 🇮🇳
+focus:        SAP FICO • Data Quality & Governance • Analytics
+stack:        SAP Datasphere • HANA • Databricks • Azure • Python • SQL
+currently:    Sharpening Kafka and real-time data flows
+ask_me_about: [SAP, SQL, Python, Spark, Databricks, Data Governance]
+fun_fact:     "I make data-driven jokes — they're statistically significant 📊"
+```
+
+### 🔄 End-to-End Data Flow
+
+```mermaid
+flowchart LR
+    A[("SAP FICO<br/>SAP HANA")] --> B["SAP Datasphere<br/>Apache Kafka"]
+    B --> C["Databricks<br/>PySpark & SQL"]
+    C --> D["Data Quality<br/>& Governance"]
+    D --> E["Analytics &<br/>BI Dashboards"]
+
+    style A fill:#1a1b27,stroke:#0FAAFF,stroke-width:2px,color:#ffffff
+    style B fill:#1a1b27,stroke:#00B4D8,stroke-width:2px,color:#ffffff
+    style C fill:#1a1b27,stroke:#FF3621,stroke-width:2px,color:#ffffff
+    style D fill:#1a1b27,stroke:#845EC2,stroke-width:2px,color:#ffffff
+    style E fill:#1a1b27,stroke:#22A699,stroke-width:2px,color:#ffffff
+```
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## 🛠️ Tech Stack
 
@@ -61,9 +94,9 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
     <td align="center"><b>Data & Analytics</b></td>
     <td>
       <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-      <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" />
+      <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
       <img src="https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" />
-      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" />
+      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -72,7 +105,7 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" />
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white" />
-      <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -86,8 +119,8 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
   <tr>
     <td align="center"><b>Cloud</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+      <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -104,29 +137,41 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white" />
     </td>
   </tr>
 </table>
 
----
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=theashishbisht&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theashishbisht&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <img height="175" src="https://github-readme-stats.vercel.app/api?username=theashishbisht&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+    </td>
+    <td>
+      <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theashishbisht&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=theashishbisht&theme=tokyonight&hide_border=true" />
 </div>
 
+<br>
+
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=theashishbisht&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
 </div>
 
----
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## 🐍 Contribution Graph
 
@@ -142,7 +187,9 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
   </picture>
 </div>
 
----
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## 🚀 Featured Projects
 
@@ -156,7 +203,11 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
         </a>
       </p>
       <p>End-to-end retail analytics dashboard turning store data into a clean view of sales performance, trends, and product-level insights.</p>
-      <p><b>Stack:</b> Data Viz · SQL · BI</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Data_Viz-22A699?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/BI-00B4D8?style=flat-square" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🍕 Pizza Store Sales Dashboard</h3>
@@ -166,7 +217,11 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
         </a>
       </p>
       <p>Sales analytics on a pizza store dataset — peak hours, best sellers, and order patterns surfaced through interactive dashboards.</p>
-      <p><b>Stack:</b> SQL · Dashboarding · Analytics</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Dashboarding-00B4D8?style=flat-square" />
+        <img src="https://img.shields.io/badge/Analytics-845EC2?style=flat-square" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -178,7 +233,11 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
         </a>
       </p>
       <p>SQL-driven exploration of a music store dataset to answer business questions around customers, genres, and revenue.</p>
-      <p><b>Stack:</b> SQL · EDA · Reporting</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/EDA-FF6F61?style=flat-square" />
+        <img src="https://img.shields.io/badge/Reporting-845EC2?style=flat-square" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📊 HR Data Dashboard</h3>
@@ -188,7 +247,11 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
         </a>
       </p>
       <p>Interactive HR analytics dashboard turning workforce data into a clear visual story for stakeholders.</p>
-      <p><b>Stack:</b> Data Viz · SQL · BI</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Data_Viz-22A699?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/BI-00B4D8?style=flat-square" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -200,7 +263,11 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
         </a>
       </p>
       <p>End-to-end data engineering pipeline for retail analytics — processing and transforming transaction data into actionable insights.</p>
-      <p><b>Stack:</b> Python · SQL · Pipelines</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffdd54" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pipelines-FF6F61?style=flat-square" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📈 Lending Club Project</h3>
@@ -210,7 +277,11 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
         </a>
       </p>
       <p>Data engineering and analysis on Lending Club's loan dataset — cleaning, transformation, and exploratory analysis for risk insights.</p>
-      <p><b>Stack:</b> Python · Pandas · SQL</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffdd54" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      </p>
     </td>
   </tr>
 </table>
@@ -221,7 +292,9 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
   </a>
 </div>
 
----
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## 💭 Dev Quote
 
@@ -229,7 +302,9 @@ fun_fact:    "I make data-driven jokes — they're statistically significant �
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </div>
 
----
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
 ## 🤝 Let's Connect
 
